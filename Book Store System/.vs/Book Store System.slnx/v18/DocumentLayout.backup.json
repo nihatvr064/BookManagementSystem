@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\nihat\\source\\repos\\Book Store System\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FAFF3EA9-326B-9489-7925-2F3FEC6AEE20}|Book Store System\\Book Store System.csproj|c:\\users\\nihat\\source\\repos\\book store system\\book store system\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FAFF3EA9-326B-9489-7925-2F3FEC6AEE20}|Book Store System\\Book Store System.csproj|solutionrelative:book store system\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAFF3EA9-326B-9489-7925-2F3FEC6AEE20}|Book Store System\\Book Store System.csproj|c:\\users\\nihat\\source\\repos\\book store system\\book store system\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FAFF3EA9-326B-9489-7925-2F3FEC6AEE20}|Book Store System\\Book Store System.csproj|solutionrelative:book store system\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Users\\nihat\\source\\repos\\Book Store System\\Book Store System\\Book.cs",
+              "RelativeDocumentMoniker": "Book Store System\\Book.cs",
+              "ToolTip": "C:\\Users\\nihat\\source\\repos\\Book Store System\\Book Store System\\Book.cs*",
+              "RelativeToolTip": "Book Store System\\Book.cs*",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAwwFgAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T15:24:10.662Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\nihat\\source\\repos\\Book Store System\\Book Store System\\Program.cs",
+              "RelativeDocumentMoniker": "Book Store System\\Program.cs",
+              "ToolTip": "C:\\Users\\nihat\\source\\repos\\Book Store System\\Book Store System\\Program.cs",
+              "RelativeToolTip": "Book Store System\\Program.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwAQAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T15:23:51.083Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

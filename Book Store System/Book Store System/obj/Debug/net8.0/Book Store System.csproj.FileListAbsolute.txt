@@ -1,0 +1,14 @@
+C:\Users\nihat\source\repos\Book Store System\Book Store System\bin\Debug\net8.0\Book Store System.exe
+C:\Users\nihat\source\repos\Book Store System\Book Store System\bin\Debug\net8.0\Book Store System.deps.json
+C:\Users\nihat\source\repos\Book Store System\Book Store System\bin\Debug\net8.0\Book Store System.runtimeconfig.json
+C:\Users\nihat\source\repos\Book Store System\Book Store System\bin\Debug\net8.0\Book Store System.dll
+C:\Users\nihat\source\repos\Book Store System\Book Store System\bin\Debug\net8.0\Book Store System.pdb
+C:\Users\nihat\source\repos\Book Store System\Book Store System\obj\Debug\net8.0\Book Store System.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nihat\source\repos\Book Store System\Book Store System\obj\Debug\net8.0\Book Store System.AssemblyInfoInputs.cache
+C:\Users\nihat\source\repos\Book Store System\Book Store System\obj\Debug\net8.0\Book Store System.AssemblyInfo.cs
+C:\Users\nihat\source\repos\Book Store System\Book Store System\obj\Debug\net8.0\Book Store System.csproj.CoreCompileInputs.cache
+C:\Users\nihat\source\repos\Book Store System\Book Store System\obj\Debug\net8.0\Book Store System.dll
+C:\Users\nihat\source\repos\Book Store System\Book Store System\obj\Debug\net8.0\refint\Book Store System.dll
+C:\Users\nihat\source\repos\Book Store System\Book Store System\obj\Debug\net8.0\Book Store System.pdb
+C:\Users\nihat\source\repos\Book Store System\Book Store System\obj\Debug\net8.0\Book Store System.genruntimeconfig.cache
+C:\Users\nihat\source\repos\Book Store System\Book Store System\obj\Debug\net8.0\ref\Book Store System.dll
